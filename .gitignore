@@ -1,0 +1,18 @@
+# Maven
+**/target/
+
+# IntelliJ
+.idea/
+**/.idea/
+*.iml
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets
+.env
+**/.env
+application-local.properties
