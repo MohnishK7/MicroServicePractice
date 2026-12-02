@@ -3,7 +3,6 @@ package com.MicroServicePractice.ecom_order_service.services;
 
 import com.MicroServicePractice.ecom_order_service.client.inventoryClient;
 import com.MicroServicePractice.ecom_order_service.dto.Inventory;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestTemplate;
@@ -54,3 +53,8 @@ public class OrderService {
                 .toBodilessEntity();
     }
 }
+
+/**
+ * isMyEfforts are :- current 100% ?
+ * i feel like it's not 60%
+ * */
